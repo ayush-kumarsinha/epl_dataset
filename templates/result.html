@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Match Result</title>
+    <style>
+        body {
+            background: linear-gradient(135deg, #0a1f33, #1d3d5f);
+            color: white;
+            font-family: 'Poppins', sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+        .result-card {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 30px 50px;
+            border-radius: 20px;
+            text-align: center;
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+        }
+        h1 {
+            color: #00c8ff;
+        }
+        .winner {
+            font-size: 1.5rem;
+            font-weight: bold;
+            margin: 15px 0;
+        }
+        .score {
+            color: #ccc;
+            margin-bottom: 10px;
+        }
+        .prob {
+            margin-top: 10px;
+            line-height: 1.6;
+        }
+    </style>
+</head>
+<body>
+    <div class="result-card">
+        <h1>{{ home_team }} vs {{ away_team }}</h1>
+        <div class="winner">{{ winner }}</div>
+        <div class="score">Score: {{ home_team }} {{ home_goals }} - {{ away_goals }} {{ away_team }}</div>
+        <div class="prob">
+            <b>{{ home_team }}</b> Winning Chance: {{ home_win_prob }}% <br>
+            <b>{{ away_team }}</b> Winning Chance: {{ away_win_prob }}%
+        </div>
+    </div>
+</body>
+</html>
